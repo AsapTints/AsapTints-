@@ -1,0 +1,12 @@
+# Jekyll Configuration for GitHub Pages
+
+theme: minima
+
+# Metadata
+title: "Asap Tints"
+description: "A collection of tints"
+author:
+  name: "Asap Tints"
+  email: "youremail@example.com"
+
+# Add additional configuration as needed
